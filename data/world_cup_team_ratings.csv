@@ -1,0 +1,43 @@
+team,elo,attack,defense,tempo,confederation,provenance
+Argentina,2020,1.10,0.89,0.98,CONMEBOL,World Football Elo baseline plus approximate multipliers
+France,2040,1.11,0.91,1.02,UEFA,World Football Elo baseline plus approximate multipliers
+Spain,1995,1.07,0.92,1.04,UEFA,World Football Elo baseline plus approximate multipliers
+England,1985,1.05,0.93,0.98,UEFA,World Football Elo baseline plus approximate multipliers
+Brazil,2060,1.12,0.88,1.03,CONMEBOL,World Football Elo baseline plus approximate multipliers
+Portugal,1965,1.06,0.94,1.01,UEFA,World Football Elo baseline plus approximate multipliers
+Netherlands,1975,1.05,0.92,1.02,UEFA,World Football Elo baseline plus approximate multipliers
+Belgium,1935,1.04,0.96,1.00,UEFA,World Football Elo baseline plus approximate multipliers
+Germany,1960,1.08,0.97,1.06,UEFA,World Football Elo baseline plus approximate multipliers
+Italy,1940,1.02,0.91,0.96,UEFA,World Football Elo baseline plus approximate multipliers
+Uruguay,1900,1.01,0.95,0.97,CONMEBOL,World Football Elo baseline plus approximate multipliers
+Croatia,1905,1.00,0.95,0.96,UEFA,World Football Elo baseline plus approximate multipliers
+Colombia,1885,1.02,0.97,1.00,CONMEBOL,World Football Elo baseline plus approximate multipliers
+Morocco,1860,0.98,0.94,0.95,CAF,World Football Elo baseline plus approximate multipliers
+USA,1830,0.97,1.02,1.04,CONCACAF,World Football Elo baseline plus approximate multipliers
+Mexico,1881,1.03,0.97,0.95,CONCACAF,World Football Elo listed Mexico 1881; style multipliers approximate
+Switzerland,1870,0.98,0.96,0.96,UEFA,World Football Elo baseline plus approximate multipliers
+Denmark,1865,0.99,0.95,0.98,UEFA,World Football Elo baseline plus approximate multipliers
+Austria,1855,1.01,0.97,1.05,UEFA,World Football Elo baseline plus approximate multipliers
+Japan,1845,0.99,0.98,1.05,AFC,World Football Elo baseline plus approximate multipliers
+Senegal,1815,0.97,0.98,0.99,CAF,World Football Elo baseline plus approximate multipliers
+Iran,1805,0.96,0.99,0.94,AFC,World Football Elo baseline plus approximate multipliers
+South Korea,1786,0.99,1.01,1.08,AFC,World Football Elo listed South Korea 1786; style multipliers approximate
+Australia,1765,0.95,1.02,1.02,AFC,World Football Elo baseline plus approximate multipliers
+Ecuador,1840,0.99,0.96,1.00,CONMEBOL,World Football Elo baseline plus approximate multipliers
+Paraguay,1810,0.94,0.96,0.93,CONMEBOL,World Football Elo baseline plus approximate multipliers
+Chile,1790,0.96,1.00,0.98,CONMEBOL,World Football Elo baseline plus approximate multipliers
+Peru,1770,0.94,0.99,0.95,CONMEBOL,World Football Elo baseline plus approximate multipliers
+Canada,1745,0.96,1.03,1.07,CONCACAF,World Football Elo baseline plus approximate multipliers
+Costa Rica,1715,0.91,1.03,0.91,CONCACAF,World Football Elo baseline plus approximate multipliers
+Panama,1695,0.92,1.05,1.00,CONCACAF,World Football Elo baseline plus approximate multipliers
+Saudi Arabia,1690,0.93,1.06,1.01,AFC,World Football Elo baseline plus approximate multipliers
+Qatar,1665,0.91,1.07,0.98,AFC,World Football Elo baseline plus approximate multipliers
+Tunisia,1735,0.93,0.99,0.92,CAF,World Football Elo baseline plus approximate multipliers
+Egypt,1760,0.96,0.98,0.94,CAF,World Football Elo baseline plus approximate multipliers
+Nigeria,1740,0.97,1.02,1.04,CAF,World Football Elo baseline plus approximate multipliers
+Ghana,1680,0.93,1.06,1.03,CAF,World Football Elo baseline plus approximate multipliers
+Cameroon,1705,0.94,1.04,1.02,CAF,World Football Elo baseline plus approximate multipliers
+Serbia,1810,1.00,1.01,1.03,UEFA,World Football Elo baseline plus approximate multipliers
+Poland,1795,0.98,1.01,0.97,UEFA,World Football Elo baseline plus approximate multipliers
+Ukraine,1835,0.99,0.98,1.00,UEFA,World Football Elo baseline plus approximate multipliers
+Turkey,1840,1.02,1.00,1.07,UEFA,World Football Elo baseline plus approximate multipliers

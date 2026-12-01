@@ -1,0 +1,11 @@
+timestamp,event_id,sport,market,selection,american_odds,model_prob,result,closing_american_odds
+2026-06-03T20:00:00Z,wf3,MLB,moneyline,Yankees,110,0.54,won,100
+2026-06-01T18:00:00Z,wf1,MLB,moneyline,Dodgers,-120,0.61,won,-150
+2026-06-01T19:00:00Z,wf2,MLB,moneyline,Mets,140,0.39,lost,130
+2026-06-02T18:00:00Z,wf4,MLB,moneyline,Braves,-105,0.55,lost,-115
+2026-06-02T20:00:00Z,wf5,MLB,moneyline,Mariners,125,0.50,won,105
+2026-06-04T18:00:00Z,wf6,MLB,moneyline,Padres,-700,0.90,won,-750
+2026-06-05T18:00:00Z,wf7,MLB,moneyline,Cubs,150,0.50,push,135
+2026-06-06T18:00:00Z,wf8,MLB,moneyline,Reds,120,0.56,void,110
+not-a-date,wf9,MLB,moneyline,Giants,100,0.55,lost,90
+2026-06-07T18:00:00Z,wf10,MLB,moneyline,Brewers,100,,won,90

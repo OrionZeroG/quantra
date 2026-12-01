@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local runtime state and generated reports
+reports/
+data/paper_picks.csv
+data/bets.csv
+data/bets.json
+data/model_probabilities*.json

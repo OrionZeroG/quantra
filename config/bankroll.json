@@ -1,0 +1,24 @@
+{
+  "bankroll": 1000,
+  "unit_size": 10,
+  "max_bet": 25,
+  "max_daily_exposure": 100,
+  "risk_profile": "learning_defensive",
+  "min_model_backed_edge": 0.1,
+  "min_model_backed_ev": 0.08,
+  "enable_official_picks": false,
+  "disable_positive_ev_paper": true,
+  "max_recommended_american_odds": 400,
+  "min_recommended_american_odds": -250,
+  "disabled_recommendation_markets": [
+    "both_teams_to_score"
+  ],
+  "markets_first": [
+    "mlb_moneyline",
+    "mlb_pitcher_strikeouts",
+    "soccer_1x2",
+    "soccer_draw_no_bet",
+    "kalshi_event_markets"
+  ],
+  "notes": "Illustrative paper-mode defaults only. Replace these values locally for research; Quantra does not place wagers."
+}

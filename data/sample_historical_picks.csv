@@ -1,0 +1,6 @@
+date,event_id,sport,market,selection,american_odds,model_prob,result
+2026-06-01,e1,MLB,moneyline,Dodgers,-120,0.61,won
+2026-06-02,e2,MLB,moneyline,Mets,140,0.48,lost
+2026-06-03,e3,MLB,moneyline,Yankees,110,0.54,won
+2026-06-04,e4,MLB,moneyline,Braves,-105,0.55,lost
+2026-06-05,e5,MLB,moneyline,Mariners,125,0.50,won

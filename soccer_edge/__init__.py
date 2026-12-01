@@ -1,0 +1,1 @@
+"""Soccer edge engine package."""

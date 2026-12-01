@@ -1,0 +1,5 @@
+home_team,away_team,neutral_site,odds_home,odds_draw,odds_away,odds_dnb_home,odds_dnb_away,odds_over25,odds_under25,odds_btts_yes,odds_btts_no
+Brazil,USA,true,-210,330,600,-420,310,-105,-115,-110,-110
+England,Mexico,true,-135,260,390,-250,190,115,-135,105,-125
+Argentina,France,true,170,225,170,100,100,-115,-105,-120,100
+Japan,Croatia,true,230,220,130,160,-190,125,-145,110,-130
