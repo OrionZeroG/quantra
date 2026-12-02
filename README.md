@@ -62,6 +62,10 @@ The committed bankroll configuration contains illustrative values, not personal 
   - `paper-add`, `paper-settle`, `paper-report`, `paper-snapshot-closing`, and `paper-auto-settle` operate the local paper/CLV tracker.
   - `smoke` command for no-key/configured live data adapters.
   - Optional local persistence to `data/bets.json` and `data/bets.csv`.
+- `sports_edge_engine/market_watch.py`
+  - Scans active NBA/NCAAB/NHL/NFL moneylines across multiple books.
+  - Compares the best available price with the median no-vig probability from other books.
+  - Labels output as a `market-consensus watch`, never as an independent model pick.
 - `sports_edge_engine/discord.py`
   - Stdlib-only Discord webhook formatter/poster with dry-run support and no secret logging.
 - `sports_edge_engine/adapters/`
